@@ -76,7 +76,7 @@ float maxavg = 0.0;
    	printf("not found");
    }
    else{
-   	printf("found at %d" , k+1);
+   	printf(" found at %d" , k+1);
    }
 return 0;
 }
